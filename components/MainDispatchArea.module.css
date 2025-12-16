@@ -1,0 +1,200 @@
+.mainArea {
+    flex: 1;
+    /* Takes remaining width */
+    background: var(--bg-primary);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    height: calc(100vh - var(--header-height));
+}
+
+/* Status Bar */
+.statusBar {
+    height: 48px;
+    background: var(--bg-panel);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+}
+
+.statusLeft {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.statusBadge {
+    background: var(--status-waiting);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.callId {
+    display: flex;
+    gap: 8px;
+    color: var(--text-tertiary);
+    font-size: 0.9rem;
+}
+
+.value {
+    color: var(--text-primary);
+    font-family: monospace;
+}
+
+.timer {
+    font-family: monospace;
+    color: var(--text-secondary);
+}
+
+.audioViz {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    height: 20px;
+}
+
+.bar {
+    width: 3px;
+    background: var(--text-tertiary);
+    border-radius: 2px;
+    opacity: 0.3;
+}
+
+/* Center Content */
+.centerContent {
+    flex: 1;
+    position: relative;
+    background: black;
+    /* Map bg */
+    overflow: hidden;
+}
+
+.mapContainer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    /* Mini map in corner as per screenshot */
+    height: 200px;
+    z-index: 10;
+    border-bottom-left-radius: 12px;
+    overflow: hidden;
+    border-left: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.mapPlaceholder {
+    width: 100%;
+    height: 100%;
+    background: #1e293b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: radial-gradient(#334155 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.locatingOverlay {
+    display: flex;
+    gap: 8px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    align-items: center;
+}
+
+.activeCallOverlay {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at center, #1e293b 0%, #0b101a 70%);
+}
+
+.waitingState {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text-tertiary);
+}
+
+.headphoneIcon {
+    opacity: 0.2;
+}
+
+/* Input Area */
+.inputArea {
+    height: 80px;
+    background: var(--bg-panel);
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    padding: 0 1.5rem;
+    gap: 1rem;
+}
+
+.micButton {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--bg-card);
+    border: none;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.micButton:hover {
+    background: var(--bg-primary);
+    color: white;
+}
+
+.inputWrapper {
+    flex: 1;
+    height: 44px;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+.textInput {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.textInput::placeholder {
+    color: var(--text-tertiary);
+}
+
+.sendButton {
+    height: 44px;
+    padding: 0 1.5rem;
+    background: var(--accent-blue);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.sendButton:hover {
+    background: var(--accent-blue-hover);
+}

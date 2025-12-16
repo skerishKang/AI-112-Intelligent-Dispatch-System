@@ -1,0 +1,163 @@
+.panel {
+    width: 320px;
+    height: calc(100vh - var(--header-height));
+    background: var(--bg-panel);
+    border-left: 1px solid var(--border-color);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.headerIcon {
+    color: var(--accent-blue);
+    font-size: 0.9rem;
+}
+
+.title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-tertiary);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+/* Urgency Score */
+.scoreHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.progressBarBg {
+    width: 100%;
+    height: 8px;
+    background: var(--bg-primary);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.progressBarFill {
+    background: var(--text-tertiary);
+    height: 100%;
+}
+
+.aiRecommendation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.badgeAnalyzing {
+    background: var(--text-tertiary);
+    color: white;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: 700;
+}
+
+/* Fields */
+.fieldLabel {
+    font-size: 0.7rem;
+    color: var(--text-tertiary);
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+}
+
+.fieldValue {
+    font-size: 1rem;
+    font-style: italic;
+    color: var(--text-secondary);
+}
+
+.gridRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+/* Dispatch Decision */
+.decisionSection {
+    margin-top: auto;
+    /* Push to bottom */
+    display: flex;
+    flex-direction: column;
+}
+
+.description {
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+    margin-bottom: 1rem;
+}
+
+.confirmButton {
+    width: 100%;
+    padding: 0.85rem;
+    background: var(--accent-blue);
+    color: white;
+    border: none;
+    font-weight: 700;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.confirmButton:hover {
+    background: var(--accent-blue-hover);
+}
+
+.codeGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.codeBtn {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.codeBtn:hover {
+    border-color: var(--text-tertiary);
+}
+
+.code0:hover {
+    border-color: var(--accent-red);
+    color: var(--accent-red);
+}
+
+.code4 {
+    grid-column: span 3;
+}

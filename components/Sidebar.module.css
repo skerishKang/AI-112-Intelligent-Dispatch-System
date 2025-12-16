@@ -1,0 +1,117 @@
+.sidebar {
+    width: 320px;
+    height: calc(100vh - var(--header-height));
+    background: var(--bg-panel);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+
+.sectionHeader {
+    margin-bottom: 1rem;
+}
+
+.sectionTitle {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-tertiary);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.tabs {
+    display: flex;
+    background: var(--bg-card);
+    padding: 4px;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+}
+
+.tab {
+    flex: 1;
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: none;
+    background: transparent;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.tab.active {
+    background: var(--accent-blue);
+    color: white;
+}
+
+.cardList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.card {
+    background: var(--bg-card);
+    border: 1px solid --border-color;
+    border-radius: 6px;
+    padding: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    border-color: var(--text-tertiary);
+}
+
+.card.high {
+    border-left: 3px solid var(--accent-red);
+}
+
+.card.medium {
+    border-left: 3px solid var(--accent-orange);
+}
+
+.card.low {
+    border-left: 3px solid var(--accent-green);
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+}
+
+.cardType {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.badge {
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.badgeEN {
+    color: var(--accent-green);
+    border: 1px solid var(--accent-green);
+}
+
+.badgeZH {
+    color: var(--accent-orange);
+    border: 1px solid var(--accent-orange);
+}
+
+.cardStatus {
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    font-style: italic;
+}
